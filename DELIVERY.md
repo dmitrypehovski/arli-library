@@ -1,8 +1,8 @@
 # Delivery & fulfilment
 
-1. Buyer pays the Stripe payment link for a cluster SKU (email is mandatory at checkout).
-2. `checkout.session.completed` webhook matches `metadata.sku` and mints a 7-day SigV4 zip URL.
-3. The link is mailed to the checkout email and written to the order ledger.
-4. Preview is this sample pack: 3 full article+hero packages and 3 citation cards, same licence shape.
+1. Buyer pays the SKU's Stripe payment link (PLN, email required at checkout).
+2. `checkout.session.completed` matches `metadata.sku`, mints a 7-day SigV4 zip URL, mails it.
+3. The same page is the `after_completion` target: `thanks/<sku>.html`, price shown.
+4. Every plink is `active=true`, read 200, and redirects to its own thanks page.
 
-Full-packs, bundles and bespoke cuts are quoted by reply to any sample link.
+Data: `data/prices.json`, `data/skus.json`, `data/checkout.json` (101 SKUs each).
