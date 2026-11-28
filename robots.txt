@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arli.10stellarflare.club/sitemap.xml
