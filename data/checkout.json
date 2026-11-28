@@ -1,0 +1,709 @@
+{
+ "leads-dental_clinics": {
+  "link": "plink_1UghWqFWJxKObuiSpMNK4khZ",
+  "url": "https://buy.stripe.com/00wdR9chA5ce7M5dlwdZ603",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-hotels": {
+  "link": "plink_1UghWrFWJxKObuiS23zTWJPP",
+  "url": "https://buy.stripe.com/bJe9ATftM0VY8Q9bdodZ604",
+  "amount_usd": 99,
+  "amount_pln": 40346,
+  "currency": "pln"
+ },
+ "leads-electricians": {
+  "link": "plink_1UghWsFWJxKObuiSTeVL0ejM",
+  "url": "https://buy.stripe.com/28EfZh2H07kmaYh2GSdZ605",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-gyms_fitness": {
+  "link": "plink_1UghWtFWJxKObuiSYh2bTq2S",
+  "url": "https://buy.stripe.com/eVq8wP4P83460jD4P0dZ606",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-bars_pubs": {
+  "link": "plink_1UghWuFWJxKObuiSvSdm0bvH",
+  "url": "https://buy.stripe.com/4gM9AT3L4dIK7M581cdZ607",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-law_firms": {
+  "link": "plink_1UghWvFWJxKObuiSJefqVs9U",
+  "url": "https://buy.stripe.com/fZu00j1CW6gi8Q95T4dZ608",
+  "amount_usd": 99,
+  "amount_pln": 40346,
+  "currency": "pln"
+ },
+ "leads-restaurants": {
+  "link": "plink_1UghWwFWJxKObuiSRcVeRJ9x",
+  "url": "https://buy.stripe.com/14AaEX95o3464zTchsdZ609",
+  "amount_usd": 99,
+  "amount_pln": 40346,
+  "currency": "pln"
+ },
+ "leads-plumbers": {
+  "link": "plink_1UghWxFWJxKObuiS5KUoXhwr",
+  "url": "https://buy.stripe.com/7sY6oHgxQfQSd6pgxIdZ60a",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-auto_repair": {
+  "link": "plink_1UghWyFWJxKObuiSbXIFl66j",
+  "url": "https://buy.stripe.com/aFa14n6XggUW8Q9a9kdZ60b",
+  "amount_usd": 79,
+  "amount_pln": 32196,
+  "currency": "pln"
+ },
+ "leads-coffee_roasteries": {
+  "link": "plink_1UghWzFWJxKObuiSS4LGlZHh",
+  "url": "https://buy.stripe.com/bJe28repI48aaYh6X8dZ60c",
+  "amount_usd": 69,
+  "amount_pln": 28120,
+  "currency": "pln"
+ },
+ "leads-cafes_espresso": {
+  "link": "plink_1UghX0FWJxKObuiSsTrY9cPT",
+  "url": "https://buy.stripe.com/dRmdR92H0dIK3vPbdodZ60d",
+  "amount_usd": 59,
+  "amount_pln": 24045,
+  "currency": "pln"
+ },
+ "leads-specialty_retail": {
+  "link": "plink_1UghX1FWJxKObuiSZUZBdztf",
+  "url": "https://buy.stripe.com/7sYfZh5Tc7km2rLftEdZ60e",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-hostels_guesthouses": {
+  "link": "plink_1UghX2FWJxKObuiSUzxVF4B3",
+  "url": "https://buy.stripe.com/28EeVda9sawy7M5a9kdZ60f",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-breweries_taprooms": {
+  "link": "plink_1UghX3FWJxKObuiSaklXhvjg",
+  "url": "https://buy.stripe.com/fZu5kDgxQ6gi3vP0yKdZ60g",
+  "amount_usd": 69,
+  "amount_pln": 28120,
+  "currency": "pln"
+ },
+ "leads-car_dealers": {
+  "link": "plink_1UghX4FWJxKObuiSHYb13RbK",
+  "url": "https://buy.stripe.com/4gMeVdepIbACd6p95gdZ60h",
+  "amount_usd": 69,
+  "amount_pln": 28120,
+  "currency": "pln"
+ },
+ "leads-spas_wellness": {
+  "link": "plink_1UghX5FWJxKObuiSi5yHI5Xa",
+  "url": "https://buy.stripe.com/5kQfZh4P8cEG5DX81cdZ60i",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-auto_body_glass": {
+  "link": "plink_1UghX6FWJxKObuiSIiGdk6yC",
+  "url": "https://buy.stripe.com/3cI00j95ogUWgiB95gdZ60j",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-hvac_heating": {
+  "link": "plink_1UghX7FWJxKObuiSfhKMILq9",
+  "url": "https://buy.stripe.com/bJe8wP95ofQS4zT5T4dZ60k",
+  "amount_usd": 59,
+  "amount_pln": 24045,
+  "currency": "pln"
+ },
+ "leads-notaries_legal": {
+  "link": "plink_1UghX7FWJxKObuiSUZclXt3m",
+  "url": "https://buy.stripe.com/bJecN56Xg5ce2rL1COdZ60l",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-personal_training_yoga": {
+  "link": "plink_1UghX8FWJxKObuiSlmQfXgQz",
+  "url": "https://buy.stripe.com/9B63cv5TcgUWd6pgxIdZ60m",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-medical_practices": {
+  "link": "plink_1UghX9FWJxKObuiSMEjGv5Yt",
+  "url": "https://buy.stripe.com/9B6bJ181k48aeatdlwdZ60n",
+  "amount_usd": 59,
+  "amount_pln": 24045,
+  "currency": "pln"
+ },
+ "leads-supermarkets_grocery": {
+  "link": "plink_1UghXAFWJxKObuiS1zlpkRh6",
+  "url": "https://buy.stripe.com/bJe00j81keMOd6p81cdZ60o",
+  "amount_usd": 59,
+  "amount_pln": 24045,
+  "currency": "pln"
+ },
+ "leads-tire_wheel": {
+  "link": "plink_1UghXBFWJxKObuiSISzJXVqL",
+  "url": "https://buy.stripe.com/28E4gza9sbACeat3KWdZ60p",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-construction_renovation": {
+  "link": "plink_1UghXCFWJxKObuiS1dDAag0L",
+  "url": "https://buy.stripe.com/3cI4gz3L45ce8Q94P0dZ60q",
+  "amount_usd": 69,
+  "amount_pln": 28120,
+  "currency": "pln"
+ },
+ "leads-tourism_travel": {
+  "link": "plink_1UghXDFWJxKObuiSybQ7y9ja",
+  "url": "https://buy.stripe.com/3cIdR90ySgUWfexbdodZ60r",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-education_training": {
+  "link": "plink_1UghXEFWJxKObuiShsT3hnBx",
+  "url": "https://buy.stripe.com/aFaaEX3L4eMO9UdepAdZ60s",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-veterinarians": {
+  "link": "plink_1UghXFFWJxKObuiSFjP17tur",
+  "url": "https://buy.stripe.com/fZu14n81kdIK5DX0yKdZ60t",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-beauty_salons": {
+  "link": "plink_1UghXGFWJxKObuiSi1VsaavQ",
+  "url": "https://buy.stripe.com/28E14na9s0VY7M54P0dZ60u",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-orthodontics": {
+  "link": "plink_1UghXHFWJxKObuiSeavicVhv",
+  "url": "https://buy.stripe.com/bJeaEXepI8oq1nH95gdZ60v",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-pizzerias": {
+  "link": "plink_1UghXIFWJxKObuiS3g7X0eg5",
+  "url": "https://buy.stripe.com/bJecN5bdw5ce4zT6X8dZ60w",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-accounting_tax": {
+  "link": "plink_1UghXJFWJxKObuiSTFJDqOGP",
+  "url": "https://buy.stripe.com/4gM28r1CW202fexdlwdZ60x",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-logistics_transport": {
+  "link": "plink_1UghXJFWJxKObuiS2HXInNNB",
+  "url": "https://buy.stripe.com/eVq00j1CW0VY0jD5T4dZ60y",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-real_estate": {
+  "link": "plink_1UghXKFWJxKObuiSxEE7YrWD",
+  "url": "https://buy.stripe.com/7sY3cv0yS6gi3vP95gdZ60z",
+  "amount_usd": 49,
+  "amount_pln": 19969,
+  "currency": "pln"
+ },
+ "leads-cleaning_laundry": {
+  "link": "plink_1UghXLFWJxKObuiSKII8WH4A",
+  "url": "https://buy.stripe.com/cNidR96XgeMO5DX5T4dZ60A",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-it_web_marketing": {
+  "link": "plink_1UghXMFWJxKObuiS86ohzOYE",
+  "url": "https://buy.stripe.com/7sY6oH4P8fQSgiB0yKdZ60B",
+  "amount_usd": 59,
+  "amount_pln": 24045,
+  "currency": "pln"
+ },
+ "leads-pharmacies_optics": {
+  "link": "plink_1UghXNFWJxKObuiS6m10jacd",
+  "url": "https://buy.stripe.com/8x24gz6XgfQS9UdbdodZ60C",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "leads-ALL": {
+  "link": "plink_1UghXOFWJxKObuiS7uztmawl",
+  "url": "https://buy.stripe.com/9B6dR9chAfQSc2lbdodZ60D",
+  "amount_usd": 1480,
+  "amount_pln": 603159,
+  "currency": "pln"
+ },
+ "cite-Backup": {
+  "link": "plink_1UghXPFWJxKObuiSKn6bGI8N",
+  "url": "https://buy.stripe.com/7sY8wP6XgbACgiB5T4dZ60E",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Build": {
+  "link": "plink_1UghXQFWJxKObuiS1SHm4fOX",
+  "url": "https://buy.stripe.com/9B6aEX0yS9sufex2GSdZ60F",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-CDN": {
+  "link": "plink_1UghXRFWJxKObuiSEW3U872Y",
+  "url": "https://buy.stripe.com/8x2fZhgxQ48a6I1dlwdZ60G",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Cilium": {
+  "link": "plink_1UghXSFWJxKObuiSQEToMYJM",
+  "url": "https://buy.stripe.com/9B6aEXa9s3468Q94P0dZ60H",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-ClickHouse": {
+  "link": "plink_1UghXTFWJxKObuiSGKeqCWUc",
+  "url": "https://buy.stripe.com/bJe5kDgxQ0VY7M5bdodZ60I",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Distributed": {
+  "link": "plink_1UghXTFWJxKObuiS6BVLY8hE",
+  "url": "https://buy.stripe.com/cNi4gza9s5ce2rL2GSdZ60J",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Go": {
+  "link": "plink_1UghXUFWJxKObuiS9tvlDRYn",
+  "url": "https://buy.stripe.com/28E4gz1CW0VYaYh3KWdZ60K",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-K8s": {
+  "link": "plink_1UghXVFWJxKObuiSDNK1phLO",
+  "url": "https://buy.stripe.com/cNi4gz6Xg202d6p6X8dZ60L",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Kafka": {
+  "link": "plink_1UghXWFWJxKObuiSEQOJlHRp",
+  "url": "https://buy.stripe.com/fZu14n2H0eMO6I1a9kdZ60M",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-LLM": {
+  "link": "plink_1UghXXFWJxKObuiS540gThpM",
+  "url": "https://buy.stripe.com/cNi14n3L4cEGaYh95gdZ60N",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-LSM": {
+  "link": "plink_1UghXYFWJxKObuiS1ysbPBO3",
+  "url": "https://buy.stripe.com/5kQ9ATdlEbAC8Q94P0dZ60O",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-MVCC": {
+  "link": "plink_1UghXZFWJxKObuiSVNQLQbmO",
+  "url": "https://buy.stripe.com/aFa14n4P88oq9Ud4P0dZ60P",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-MySQL": {
+  "link": "plink_1UghXaFWJxKObuiSoqMS8LqK",
+  "url": "https://buy.stripe.com/cNi3cv3L4346aYha9kdZ60Q",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Nginx": {
+  "link": "plink_1UghXbFWJxKObuiS0Q886oEj",
+  "url": "https://buy.stripe.com/3cIfZh81k6gic2l81cdZ60R",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-OAuth": {
+  "link": "plink_1UghXcFWJxKObuiSRD3srSQF",
+  "url": "https://buy.stripe.com/14A00ja9s0VY5DX81cdZ60S",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Postgres": {
+  "link": "plink_1UghXdFWJxKObuiSmueDIGZO",
+  "url": "https://buy.stripe.com/aFaeVd2H0dIK3vPa9kdZ60T",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Prometheus": {
+  "link": "plink_1UghXeFWJxKObuiSVVHf4qqm",
+  "url": "https://buy.stripe.com/5kQaEX3L4eMO7M581cdZ60U",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Python": {
+  "link": "plink_1UghXfFWJxKObuiSxpEulzUx",
+  "url": "https://buy.stripe.com/cNi3cv2H05cegiB3KWdZ60V",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Redis": {
+  "link": "plink_1UghXgFWJxKObuiSlIm9uesd",
+  "url": "https://buy.stripe.com/14A28rdlE6gieat5T4dZ60W",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Rust": {
+  "link": "plink_1UghXhFWJxKObuiSRmGTGAsC",
+  "url": "https://buy.stripe.com/6oU7sLchAdIKfex2GSdZ60X",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-S3": {
+  "link": "plink_1UghXiFWJxKObuiS8Ssp7tNV",
+  "url": "https://buy.stripe.com/9B69AT1CW8oq0jDa9kdZ60Y",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-SQLite": {
+  "link": "plink_1UghXjFWJxKObuiSpQcZeBcc",
+  "url": "https://buy.stripe.com/9B65kD81kawyaYhepAdZ60Z",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Spark": {
+  "link": "plink_1UghXkFWJxKObuiShUxqaIt8",
+  "url": "https://buy.stripe.com/6oU8wPftMawyaYh5T4dZ610",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-TCP": {
+  "link": "plink_1UghXlFWJxKObuiSyroVl3Fj",
+  "url": "https://buy.stripe.com/aFacN54P848a4zTchsdZ611",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-TLS": {
+  "link": "plink_1UghXlFWJxKObuiSaSwDivbT",
+  "url": "https://buy.stripe.com/4gM9ATdlE0VY0jDepAdZ612",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Terraform": {
+  "link": "plink_1UghXmFWJxKObuiSPRVTCOhV",
+  "url": "https://buy.stripe.com/bJefZhftM5ce6I1gxIdZ613",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Vault": {
+  "link": "plink_1UghXnFWJxKObuiSlwo79HbK",
+  "url": "https://buy.stripe.com/8x24gz1CWcEGd6p5T4dZ614",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-Vector": {
+  "link": "plink_1UghXoFWJxKObuiSlpCBeEFZ",
+  "url": "https://buy.stripe.com/9B6dR94P8fQSfex95gdZ615",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-WASM": {
+  "link": "plink_1UghXpFWJxKObuiSLKSiaFEs",
+  "url": "https://buy.stripe.com/4gM6oH4P80VY7M56X8dZ616",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-eBPF": {
+  "link": "plink_1UghXqFWJxKObuiSwOk2bpzA",
+  "url": "https://buy.stripe.com/7sY8wP5Tc7kmfexftEdZ617",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "cite-gRPC": {
+  "link": "plink_1UghXrFWJxKObuiSAiYPThhs",
+  "url": "https://buy.stripe.com/bJe8wP1CW5ceaYha9kdZ618",
+  "amount_usd": 39,
+  "amount_pln": 15894,
+  "currency": "pln"
+ },
+ "lib-backup": {
+  "link": "plink_1UghXsFWJxKObuiSdSapEAoP",
+  "url": "https://buy.stripe.com/8x2fZha9sgUW2rLchsdZ619",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-build": {
+  "link": "plink_1UghXtFWJxKObuiSW9uMQnr0",
+  "url": "https://buy.stripe.com/5kQ3cv3L4awy3vP3KWdZ61a",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-cdn": {
+  "link": "plink_1UghXuFWJxKObuiSVsLzT7Fn",
+  "url": "https://buy.stripe.com/fZubJ1a9s9su0jD4P0dZ61b",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-cilium": {
+  "link": "plink_1UghXvFWJxKObuiSUMBLjk9w",
+  "url": "https://buy.stripe.com/dRm7sLdlEcEG4zTdlwdZ61c",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-clickhouse": {
+  "link": "plink_1UghXwFWJxKObuiSfsDtSf01",
+  "url": "https://buy.stripe.com/fZu28r5Tc6gigiBftEdZ61d",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-consensus": {
+  "link": "plink_1UghXwFWJxKObuiSHS1Vi6me",
+  "url": "https://buy.stripe.com/7sY14nbdwgUW3vPepAdZ61e",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-distributed": {
+  "link": "plink_1UghXxFWJxKObuiSGsED28DB",
+  "url": "https://buy.stripe.com/fZu9ATdlE48agiB95gdZ61f",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-ebpf": {
+  "link": "plink_1UghXyFWJxKObuiS7U7MtCay",
+  "url": "https://buy.stripe.com/aFacN5dlEbAC6I1chsdZ61g",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-go": {
+  "link": "plink_1UghXzFWJxKObuiSS9nF1qBm",
+  "url": "https://buy.stripe.com/9B64gzbdweMO0jDepAdZ61h",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-grpc": {
+  "link": "plink_1UghY0FWJxKObuiSZsyGetcr",
+  "url": "https://buy.stripe.com/14A00ja9s48a3vPepAdZ61i",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-k8s": {
+  "link": "plink_1UghY1FWJxKObuiSpx2Xvhq9",
+  "url": "https://buy.stripe.com/fZubJ11CWeMO3vPa9kdZ61j",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-kafka": {
+  "link": "plink_1UghY2FWJxKObuiS61q1vOup",
+  "url": "https://buy.stripe.com/fZubJ12H0346aYhbdodZ61k",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-llm": {
+  "link": "plink_1UghY3FWJxKObuiSpmPQTqHW",
+  "url": "https://buy.stripe.com/00wbJ1ftM8oq4zTbdodZ61l",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-lsm": {
+  "link": "plink_1UghY4FWJxKObuiSiYBXlWfN",
+  "url": "https://buy.stripe.com/7sY8wPepI7kmfex1COdZ61m",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-mvcc": {
+  "link": "plink_1UghY5FWJxKObuiSS08qFePT",
+  "url": "https://buy.stripe.com/28E8wPgxQcEGc2l2GSdZ61n",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-mysql": {
+  "link": "plink_1UghY6FWJxKObuiS9uZzmkkz",
+  "url": "https://buy.stripe.com/00wdR9chA7km5DX2GSdZ61o",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-nginx": {
+  "link": "plink_1UghY7FWJxKObuiSAodiBcFd",
+  "url": "https://buy.stripe.com/fZubJ1gxQ0VYeat2GSdZ61p",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-oauth": {
+  "link": "plink_1UghY8FWJxKObuiSb9WEfEU8",
+  "url": "https://buy.stripe.com/28EfZhdlE6gi7M53KWdZ61q",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-postgres": {
+  "link": "plink_1UghY8FWJxKObuiSpg80rs6s",
+  "url": "https://buy.stripe.com/eVq5kD5Tcawy1nHgxIdZ61r",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-prometheus": {
+  "link": "plink_1UghY9FWJxKObuiS4JLT87SC",
+  "url": "https://buy.stripe.com/cNi6oHchAcEG5DX6X8dZ61s",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-python": {
+  "link": "plink_1UghYAFWJxKObuiSrqlBnk10",
+  "url": "https://buy.stripe.com/9B6cN51CW6gigiBftEdZ61t",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-redis": {
+  "link": "plink_1UghYBFWJxKObuiSL03PimrV",
+  "url": "https://buy.stripe.com/dRmaEX81k7kmc2lchsdZ61u",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-rust": {
+  "link": "plink_1UghYCFWJxKObuiSbIKNk24V",
+  "url": "https://buy.stripe.com/aFa9AT6Xgawyd6p81cdZ61v",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-s3": {
+  "link": "plink_1UghYDFWJxKObuiSO8b2Lote",
+  "url": "https://buy.stripe.com/fZudR9gxQ5ce3vP4P0dZ61w",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-spark": {
+  "link": "plink_1UghYEFWJxKObuiS9Mtauhgy",
+  "url": "https://buy.stripe.com/9B614n1CW6gi5DX1COdZ61x",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-sqlite": {
+  "link": "plink_1UghYFFWJxKObuiSFgSYI7yV",
+  "url": "https://buy.stripe.com/5kQ9ATdlEeMO1nH0yKdZ61y",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-tcp": {
+  "link": "plink_1UghYGFWJxKObuiSGzAfvWJn",
+  "url": "https://buy.stripe.com/14A28rftM7km2rL4P0dZ61z",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-terraform": {
+  "link": "plink_1UghYHFWJxKObuiSyRx33kJB",
+  "url": "https://buy.stripe.com/9B63cv5Tc9sufex2GSdZ61A",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-tls": {
+  "link": "plink_1UghYIFWJxKObuiShuFCmCYm",
+  "url": "https://buy.stripe.com/00w8wPepI0VY4zT0yKdZ61B",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-vault": {
+  "link": "plink_1UghYJFWJxKObuiSVs4BgcFE",
+  "url": "https://buy.stripe.com/28E00j3L4gUW2rL1COdZ61C",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-vector": {
+  "link": "plink_1UghYKFWJxKObuiS8ag1gGOF",
+  "url": "https://buy.stripe.com/8x29AT95o7km4zT95gdZ61D",
+  "amount_usd": 149,
+  "amount_pln": 60723,
+  "currency": "pln"
+ },
+ "lib-wasm": {
+  "link": "plink_1UghYKFWJxKObuiSCaplUeft",
+  "url": "https://buy.stripe.com/28EfZhgxQeMO9Uda9kdZ61E",
+  "amount_usd": 199,
+  "amount_pln": 81100,
+  "currency": "pln"
+ },
+ "lib-ALL": {
+  "link": "plink_1UghYLFWJxKObuiSmACffzCn",
+  "url": "https://buy.stripe.com/00w7sLdlE5cefex6X8dZ61F",
+  "amount_usd": 999,
+  "amount_pln": 407132,
+  "currency": "pln"
+ }
+}

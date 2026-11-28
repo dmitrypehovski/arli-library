@@ -1,0 +1,608 @@
+{
+"leads-dental_clinics": {
+"plink": "plink_1UghWqFWJxKObuiSpMNK4khZ",
+"pln": 32196,
+"url": "https://buy.stripe.com/00wdR9chA5ce7M5dlwdZ603",
+"usd": 79
+},
+"leads-hotels": {
+"plink": "plink_1UghWrFWJxKObuiS23zTWJPP",
+"pln": 40346,
+"url": "https://buy.stripe.com/bJe9ATftM0VY8Q9bdodZ604",
+"usd": 99
+},
+"leads-electricians": {
+"plink": "plink_1UghWsFWJxKObuiSTeVL0ejM",
+"pln": 32196,
+"url": "https://buy.stripe.com/28EfZh2H07kmaYh2GSdZ605",
+"usd": 79
+},
+"leads-gyms_fitness": {
+"plink": "plink_1UghWtFWJxKObuiSYh2bTq2S",
+"pln": 32196,
+"url": "https://buy.stripe.com/eVq8wP4P83460jD4P0dZ606",
+"usd": 79
+},
+"leads-bars_pubs": {
+"plink": "plink_1UghWuFWJxKObuiSvSdm0bvH",
+"pln": 32196,
+"url": "https://buy.stripe.com/4gM9AT3L4dIK7M581cdZ607",
+"usd": 79
+},
+"leads-law_firms": {
+"plink": "plink_1UghWvFWJxKObuiSJefqVs9U",
+"pln": 40346,
+"url": "https://buy.stripe.com/fZu00j1CW6gi8Q95T4dZ608",
+"usd": 99
+},
+"leads-restaurants": {
+"plink": "plink_1UghWwFWJxKObuiSRcVeRJ9x",
+"pln": 40346,
+"url": "https://buy.stripe.com/14AaEX95o3464zTchsdZ609",
+"usd": 99
+},
+"leads-plumbers": {
+"plink": "plink_1UghWxFWJxKObuiS5KUoXhwr",
+"pln": 32196,
+"url": "https://buy.stripe.com/7sY6oHgxQfQSd6pgxIdZ60a",
+"usd": 79
+},
+"leads-auto_repair": {
+"plink": "plink_1UghWyFWJxKObuiSbXIFl66j",
+"pln": 32196,
+"url": "https://buy.stripe.com/aFa14n6XggUW8Q9a9kdZ60b",
+"usd": 79
+},
+"leads-coffee_roasteries": {
+"plink": "plink_1UghWzFWJxKObuiSS4LGlZHh",
+"pln": 28120,
+"url": "https://buy.stripe.com/bJe28repI48aaYh6X8dZ60c",
+"usd": 69
+},
+"leads-cafes_espresso": {
+"plink": "plink_1UghX0FWJxKObuiSsTrY9cPT",
+"pln": 24045,
+"url": "https://buy.stripe.com/dRmdR92H0dIK3vPbdodZ60d",
+"usd": 59
+},
+"leads-specialty_retail": {
+"plink": "plink_1UghX1FWJxKObuiSZUZBdztf",
+"pln": 19969,
+"url": "https://buy.stripe.com/7sYfZh5Tc7km2rLftEdZ60e",
+"usd": 49
+},
+"leads-hostels_guesthouses": {
+"plink": "plink_1UghX2FWJxKObuiSUzxVF4B3",
+"pln": 19969,
+"url": "https://buy.stripe.com/28EeVda9sawy7M5a9kdZ60f",
+"usd": 49
+},
+"leads-breweries_taprooms": {
+"plink": "plink_1UghX3FWJxKObuiSaklXhvjg",
+"pln": 28120,
+"url": "https://buy.stripe.com/fZu5kDgxQ6gi3vP0yKdZ60g",
+"usd": 69
+},
+"leads-car_dealers": {
+"plink": "plink_1UghX4FWJxKObuiSHYb13RbK",
+"pln": 28120,
+"url": "https://buy.stripe.com/4gMeVdepIbACd6p95gdZ60h",
+"usd": 69
+},
+"leads-spas_wellness": {
+"plink": "plink_1UghX5FWJxKObuiSi5yHI5Xa",
+"pln": 15894,
+"url": "https://buy.stripe.com/5kQfZh4P8cEG5DX81cdZ60i",
+"usd": 39
+},
+"leads-auto_body_glass": {
+"plink": "plink_1UghX6FWJxKObuiSIiGdk6yC",
+"pln": 15894,
+"url": "https://buy.stripe.com/3cI00j95ogUWgiB95gdZ60j",
+"usd": 39
+},
+"leads-hvac_heating": {
+"plink": "plink_1UghX7FWJxKObuiSfhKMILq9",
+"pln": 24045,
+"url": "https://buy.stripe.com/bJe8wP95ofQS4zT5T4dZ60k",
+"usd": 59
+},
+"leads-notaries_legal": {
+"plink": "plink_1UghX7FWJxKObuiSUZclXt3m",
+"pln": 15894,
+"url": "https://buy.stripe.com/bJecN56Xg5ce2rL1COdZ60l",
+"usd": 39
+},
+"leads-personal_training_yoga": {
+"plink": "plink_1UghX8FWJxKObuiSlmQfXgQz",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B63cv5TcgUWd6pgxIdZ60m",
+"usd": 39
+},
+"leads-medical_practices": {
+"plink": "plink_1UghX9FWJxKObuiSMEjGv5Yt",
+"pln": 24045,
+"url": "https://buy.stripe.com/9B6bJ181k48aeatdlwdZ60n",
+"usd": 59
+},
+"leads-supermarkets_grocery": {
+"plink": "plink_1UghXAFWJxKObuiS1zlpkRh6",
+"pln": 24045,
+"url": "https://buy.stripe.com/bJe00j81keMOd6p81cdZ60o",
+"usd": 59
+},
+"leads-tire_wheel": {
+"plink": "plink_1UghXBFWJxKObuiSISzJXVqL",
+"pln": 15894,
+"url": "https://buy.stripe.com/28E4gza9sbACeat3KWdZ60p",
+"usd": 39
+},
+"leads-construction_renovation": {
+"plink": "plink_1UghXCFWJxKObuiS1dDAag0L",
+"pln": 28120,
+"url": "https://buy.stripe.com/3cI4gz3L45ce8Q94P0dZ60q",
+"usd": 69
+},
+"leads-tourism_travel": {
+"plink": "plink_1UghXDFWJxKObuiSybQ7y9ja",
+"pln": 19969,
+"url": "https://buy.stripe.com/3cIdR90ySgUWfexbdodZ60r",
+"usd": 49
+},
+"leads-education_training": {
+"plink": "plink_1UghXEFWJxKObuiShsT3hnBx",
+"pln": 15894,
+"url": "https://buy.stripe.com/aFaaEX3L4eMO9UdepAdZ60s",
+"usd": 39
+},
+"leads-veterinarians": {
+"plink": "plink_1UghXFFWJxKObuiSFjP17tur",
+"pln": 15894,
+"url": "https://buy.stripe.com/fZu14n81kdIK5DX0yKdZ60t",
+"usd": 39
+},
+"leads-beauty_salons": {
+"plink": "plink_1UghXGFWJxKObuiSi1VsaavQ",
+"pln": 15894,
+"url": "https://buy.stripe.com/28E14na9s0VY7M54P0dZ60u",
+"usd": 39
+},
+"leads-orthodontics": {
+"plink": "plink_1UghXHFWJxKObuiSeavicVhv",
+"pln": 19969,
+"url": "https://buy.stripe.com/bJeaEXepI8oq1nH95gdZ60v",
+"usd": 49
+},
+"leads-pizzerias": {
+"plink": "plink_1UghXIFWJxKObuiS3g7X0eg5",
+"pln": 15894,
+"url": "https://buy.stripe.com/bJecN5bdw5ce4zT6X8dZ60w",
+"usd": 39
+},
+"leads-accounting_tax": {
+"plink": "plink_1UghXJFWJxKObuiSTFJDqOGP",
+"pln": 19969,
+"url": "https://buy.stripe.com/4gM28r1CW202fexdlwdZ60x",
+"usd": 49
+},
+"leads-logistics_transport": {
+"plink": "plink_1UghXJFWJxKObuiS2HXInNNB",
+"pln": 19969,
+"url": "https://buy.stripe.com/eVq00j1CW0VY0jD5T4dZ60y",
+"usd": 49
+},
+"leads-real_estate": {
+"plink": "plink_1UghXKFWJxKObuiSxEE7YrWD",
+"pln": 19969,
+"url": "https://buy.stripe.com/7sY3cv0yS6gi3vP95gdZ60z",
+"usd": 49
+},
+"leads-cleaning_laundry": {
+"plink": "plink_1UghXLFWJxKObuiSKII8WH4A",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNidR96XgeMO5DX5T4dZ60A",
+"usd": 39
+},
+"leads-it_web_marketing": {
+"plink": "plink_1UghXMFWJxKObuiS86ohzOYE",
+"pln": 24045,
+"url": "https://buy.stripe.com/7sY6oH4P8fQSgiB0yKdZ60B",
+"usd": 59
+},
+"leads-pharmacies_optics": {
+"plink": "plink_1UghXNFWJxKObuiS6m10jacd",
+"pln": 15894,
+"url": "https://buy.stripe.com/8x24gz6XgfQS9UdbdodZ60C",
+"usd": 39
+},
+"leads-ALL": {
+"plink": "plink_1UghXOFWJxKObuiS7uztmawl",
+"pln": 603159,
+"url": "https://buy.stripe.com/9B6dR9chAfQSc2lbdodZ60D",
+"usd": 1480
+},
+"cite-Backup": {
+"plink": "plink_1UghXPFWJxKObuiSKn6bGI8N",
+"pln": 15894,
+"url": "https://buy.stripe.com/7sY8wP6XgbACgiB5T4dZ60E",
+"usd": 39
+},
+"cite-Build": {
+"plink": "plink_1UghXQFWJxKObuiS1SHm4fOX",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B6aEX0yS9sufex2GSdZ60F",
+"usd": 39
+},
+"cite-CDN": {
+"plink": "plink_1UghXRFWJxKObuiSEW3U872Y",
+"pln": 15894,
+"url": "https://buy.stripe.com/8x2fZhgxQ48a6I1dlwdZ60G",
+"usd": 39
+},
+"cite-Cilium": {
+"plink": "plink_1UghXSFWJxKObuiSQEToMYJM",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B6aEXa9s3468Q94P0dZ60H",
+"usd": 39
+},
+"cite-ClickHouse": {
+"plink": "plink_1UghXTFWJxKObuiSGKeqCWUc",
+"pln": 15894,
+"url": "https://buy.stripe.com/bJe5kDgxQ0VY7M5bdodZ60I",
+"usd": 39
+},
+"cite-Distributed": {
+"plink": "plink_1UghXTFWJxKObuiS6BVLY8hE",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNi4gza9s5ce2rL2GSdZ60J",
+"usd": 39
+},
+"cite-Go": {
+"plink": "plink_1UghXUFWJxKObuiS9tvlDRYn",
+"pln": 15894,
+"url": "https://buy.stripe.com/28E4gz1CW0VYaYh3KWdZ60K",
+"usd": 39
+},
+"cite-K8s": {
+"plink": "plink_1UghXVFWJxKObuiSDNK1phLO",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNi4gz6Xg202d6p6X8dZ60L",
+"usd": 39
+},
+"cite-Kafka": {
+"plink": "plink_1UghXWFWJxKObuiSEQOJlHRp",
+"pln": 15894,
+"url": "https://buy.stripe.com/fZu14n2H0eMO6I1a9kdZ60M",
+"usd": 39
+},
+"cite-LLM": {
+"plink": "plink_1UghXXFWJxKObuiS540gThpM",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNi14n3L4cEGaYh95gdZ60N",
+"usd": 39
+},
+"cite-LSM": {
+"plink": "plink_1UghXYFWJxKObuiS1ysbPBO3",
+"pln": 15894,
+"url": "https://buy.stripe.com/5kQ9ATdlEbAC8Q94P0dZ60O",
+"usd": 39
+},
+"cite-MVCC": {
+"plink": "plink_1UghXZFWJxKObuiSVNQLQbmO",
+"pln": 15894,
+"url": "https://buy.stripe.com/aFa14n4P88oq9Ud4P0dZ60P",
+"usd": 39
+},
+"cite-MySQL": {
+"plink": "plink_1UghXaFWJxKObuiSoqMS8LqK",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNi3cv3L4346aYha9kdZ60Q",
+"usd": 39
+},
+"cite-Nginx": {
+"plink": "plink_1UghXbFWJxKObuiS0Q886oEj",
+"pln": 15894,
+"url": "https://buy.stripe.com/3cIfZh81k6gic2l81cdZ60R",
+"usd": 39
+},
+"cite-OAuth": {
+"plink": "plink_1UghXcFWJxKObuiSRD3srSQF",
+"pln": 15894,
+"url": "https://buy.stripe.com/14A00ja9s0VY5DX81cdZ60S",
+"usd": 39
+},
+"cite-Postgres": {
+"plink": "plink_1UghXdFWJxKObuiSmueDIGZO",
+"pln": 15894,
+"url": "https://buy.stripe.com/aFaeVd2H0dIK3vPa9kdZ60T",
+"usd": 39
+},
+"cite-Prometheus": {
+"plink": "plink_1UghXeFWJxKObuiSVVHf4qqm",
+"pln": 15894,
+"url": "https://buy.stripe.com/5kQaEX3L4eMO7M581cdZ60U",
+"usd": 39
+},
+"cite-Python": {
+"plink": "plink_1UghXfFWJxKObuiSxpEulzUx",
+"pln": 15894,
+"url": "https://buy.stripe.com/cNi3cv2H05cegiB3KWdZ60V",
+"usd": 39
+},
+"cite-Redis": {
+"plink": "plink_1UghXgFWJxKObuiSlIm9uesd",
+"pln": 15894,
+"url": "https://buy.stripe.com/14A28rdlE6gieat5T4dZ60W",
+"usd": 39
+},
+"cite-Rust": {
+"plink": "plink_1UghXhFWJxKObuiSRmGTGAsC",
+"pln": 15894,
+"url": "https://buy.stripe.com/6oU7sLchAdIKfex2GSdZ60X",
+"usd": 39
+},
+"cite-S3": {
+"plink": "plink_1UghXiFWJxKObuiS8Ssp7tNV",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B69AT1CW8oq0jDa9kdZ60Y",
+"usd": 39
+},
+"cite-SQLite": {
+"plink": "plink_1UghXjFWJxKObuiSpQcZeBcc",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B65kD81kawyaYhepAdZ60Z",
+"usd": 39
+},
+"cite-Spark": {
+"plink": "plink_1UghXkFWJxKObuiShUxqaIt8",
+"pln": 15894,
+"url": "https://buy.stripe.com/6oU8wPftMawyaYh5T4dZ610",
+"usd": 39
+},
+"cite-TCP": {
+"plink": "plink_1UghXlFWJxKObuiSyroVl3Fj",
+"pln": 15894,
+"url": "https://buy.stripe.com/aFacN54P848a4zTchsdZ611",
+"usd": 39
+},
+"cite-TLS": {
+"plink": "plink_1UghXlFWJxKObuiSaSwDivbT",
+"pln": 15894,
+"url": "https://buy.stripe.com/4gM9ATdlE0VY0jDepAdZ612",
+"usd": 39
+},
+"cite-Terraform": {
+"plink": "plink_1UghXmFWJxKObuiSPRVTCOhV",
+"pln": 15894,
+"url": "https://buy.stripe.com/bJefZhftM5ce6I1gxIdZ613",
+"usd": 39
+},
+"cite-Vault": {
+"plink": "plink_1UghXnFWJxKObuiSlwo79HbK",
+"pln": 15894,
+"url": "https://buy.stripe.com/8x24gz1CWcEGd6p5T4dZ614",
+"usd": 39
+},
+"cite-Vector": {
+"plink": "plink_1UghXoFWJxKObuiSlpCBeEFZ",
+"pln": 15894,
+"url": "https://buy.stripe.com/9B6dR94P8fQSfex95gdZ615",
+"usd": 39
+},
+"cite-WASM": {
+"plink": "plink_1UghXpFWJxKObuiSLKSiaFEs",
+"pln": 15894,
+"url": "https://buy.stripe.com/4gM6oH4P80VY7M56X8dZ616",
+"usd": 39
+},
+"cite-eBPF": {
+"plink": "plink_1UghXqFWJxKObuiSwOk2bpzA",
+"pln": 15894,
+"url": "https://buy.stripe.com/7sY8wP5Tc7kmfexftEdZ617",
+"usd": 39
+},
+"cite-gRPC": {
+"plink": "plink_1UghXrFWJxKObuiSAiYPThhs",
+"pln": 15894,
+"url": "https://buy.stripe.com/bJe8wP1CW5ceaYha9kdZ618",
+"usd": 39
+},
+"lib-backup": {
+"plink": "plink_1UghXsFWJxKObuiSdSapEAoP",
+"pln": 60723,
+"url": "https://buy.stripe.com/8x2fZha9sgUW2rLchsdZ619",
+"usd": 149
+},
+"lib-build": {
+"plink": "plink_1UghXtFWJxKObuiSW9uMQnr0",
+"pln": 60723,
+"url": "https://buy.stripe.com/5kQ3cv3L4awy3vP3KWdZ61a",
+"usd": 149
+},
+"lib-cdn": {
+"plink": "plink_1UghXuFWJxKObuiSVsLzT7Fn",
+"pln": 60723,
+"url": "https://buy.stripe.com/fZubJ1a9s9su0jD4P0dZ61b",
+"usd": 149
+},
+"lib-cilium": {
+"plink": "plink_1UghXvFWJxKObuiSUMBLjk9w",
+"pln": 60723,
+"url": "https://buy.stripe.com/dRm7sLdlEcEG4zTdlwdZ61c",
+"usd": 149
+},
+"lib-clickhouse": {
+"plink": "plink_1UghXwFWJxKObuiSfsDtSf01",
+"pln": 81100,
+"url": "https://buy.stripe.com/fZu28r5Tc6gigiBftEdZ61d",
+"usd": 199
+},
+"lib-consensus": {
+"plink": "plink_1UghXwFWJxKObuiSHS1Vi6me",
+"pln": 60723,
+"url": "https://buy.stripe.com/7sY14nbdwgUW3vPepAdZ61e",
+"usd": 149
+},
+"lib-distributed": {
+"plink": "plink_1UghXxFWJxKObuiSGsED28DB",
+"pln": 60723,
+"url": "https://buy.stripe.com/fZu9ATdlE48agiB95gdZ61f",
+"usd": 149
+},
+"lib-ebpf": {
+"plink": "plink_1UghXyFWJxKObuiS7U7MtCay",
+"pln": 81100,
+"url": "https://buy.stripe.com/aFacN5dlEbAC6I1chsdZ61g",
+"usd": 199
+},
+"lib-go": {
+"plink": "plink_1UghXzFWJxKObuiSS9nF1qBm",
+"pln": 81100,
+"url": "https://buy.stripe.com/9B64gzbdweMO0jDepAdZ61h",
+"usd": 199
+},
+"lib-grpc": {
+"plink": "plink_1UghY0FWJxKObuiSZsyGetcr",
+"pln": 81100,
+"url": "https://buy.stripe.com/14A00ja9s48a3vPepAdZ61i",
+"usd": 199
+},
+"lib-k8s": {
+"plink": "plink_1UghY1FWJxKObuiSpx2Xvhq9",
+"pln": 81100,
+"url": "https://buy.stripe.com/fZubJ11CWeMO3vPa9kdZ61j",
+"usd": 199
+},
+"lib-kafka": {
+"plink": "plink_1UghY2FWJxKObuiS61q1vOup",
+"pln": 81100,
+"url": "https://buy.stripe.com/fZubJ12H0346aYhbdodZ61k",
+"usd": 199
+},
+"lib-llm": {
+"plink": "plink_1UghY3FWJxKObuiSpmPQTqHW",
+"pln": 81100,
+"url": "https://buy.stripe.com/00wbJ1ftM8oq4zTbdodZ61l",
+"usd": 199
+},
+"lib-lsm": {
+"plink": "plink_1UghY4FWJxKObuiSiYBXlWfN",
+"pln": 81100,
+"url": "https://buy.stripe.com/7sY8wPepI7kmfex1COdZ61m",
+"usd": 199
+},
+"lib-mvcc": {
+"plink": "plink_1UghY5FWJxKObuiSS08qFePT",
+"pln": 81100,
+"url": "https://buy.stripe.com/28E8wPgxQcEGc2l2GSdZ61n",
+"usd": 199
+},
+"lib-mysql": {
+"plink": "plink_1UghY6FWJxKObuiS9uZzmkkz",
+"pln": 60723,
+"url": "https://buy.stripe.com/00wdR9chA7km5DX2GSdZ61o",
+"usd": 149
+},
+"lib-nginx": {
+"plink": "plink_1UghY7FWJxKObuiSAodiBcFd",
+"pln": 60723,
+"url": "https://buy.stripe.com/fZubJ1gxQ0VYeat2GSdZ61p",
+"usd": 149
+},
+"lib-oauth": {
+"plink": "plink_1UghY8FWJxKObuiSb9WEfEU8",
+"pln": 81100,
+"url": "https://buy.stripe.com/28EfZhdlE6gi7M53KWdZ61q",
+"usd": 199
+},
+"lib-postgres": {
+"plink": "plink_1UghY8FWJxKObuiSpg80rs6s",
+"pln": 81100,
+"url": "https://buy.stripe.com/eVq5kD5Tcawy1nHgxIdZ61r",
+"usd": 199
+},
+"lib-prometheus": {
+"plink": "plink_1UghY9FWJxKObuiS4JLT87SC",
+"pln": 60723,
+"url": "https://buy.stripe.com/cNi6oHchAcEG5DX6X8dZ61s",
+"usd": 149
+},
+"lib-python": {
+"plink": "plink_1UghYAFWJxKObuiSrqlBnk10",
+"pln": 60723,
+"url": "https://buy.stripe.com/9B6cN51CW6gigiBftEdZ61t",
+"usd": 149
+},
+"lib-redis": {
+"plink": "plink_1UghYBFWJxKObuiSL03PimrV",
+"pln": 81100,
+"url": "https://buy.stripe.com/dRmaEX81k7kmc2lchsdZ61u",
+"usd": 199
+},
+"lib-rust": {
+"plink": "plink_1UghYCFWJxKObuiSbIKNk24V",
+"pln": 81100,
+"url": "https://buy.stripe.com/aFa9AT6Xgawyd6p81cdZ61v",
+"usd": 199
+},
+"lib-s3": {
+"plink": "plink_1UghYDFWJxKObuiSO8b2Lote",
+"pln": 81100,
+"url": "https://buy.stripe.com/fZudR9gxQ5ce3vP4P0dZ61w",
+"usd": 199
+},
+"lib-spark": {
+"plink": "plink_1UghYEFWJxKObuiS9Mtauhgy",
+"pln": 60723,
+"url": "https://buy.stripe.com/9B614n1CW6gi5DX1COdZ61x",
+"usd": 149
+},
+"lib-sqlite": {
+"plink": "plink_1UghYFFWJxKObuiSFgSYI7yV",
+"pln": 60723,
+"url": "https://buy.stripe.com/5kQ9ATdlEeMO1nH0yKdZ61y",
+"usd": 149
+},
+"lib-tcp": {
+"plink": "plink_1UghYGFWJxKObuiSGzAfvWJn",
+"pln": 81100,
+"url": "https://buy.stripe.com/14A28rftM7km2rL4P0dZ61z",
+"usd": 199
+},
+"lib-terraform": {
+"plink": "plink_1UghYHFWJxKObuiSyRx33kJB",
+"pln": 60723,
+"url": "https://buy.stripe.com/9B63cv5Tc9sufex2GSdZ61A",
+"usd": 149
+},
+"lib-tls": {
+"plink": "plink_1UghYIFWJxKObuiShuFCmCYm",
+"pln": 81100,
+"url": "https://buy.stripe.com/00w8wPepI0VY4zT0yKdZ61B",
+"usd": 199
+},
+"lib-vault": {
+"plink": "plink_1UghYJFWJxKObuiSVs4BgcFE",
+"pln": 60723,
+"url": "https://buy.stripe.com/28E00j3L4gUW2rL1COdZ61C",
+"usd": 149
+},
+"lib-vector": {
+"plink": "plink_1UghYKFWJxKObuiS8ag1gGOF",
+"pln": 60723,
+"url": "https://buy.stripe.com/8x29AT95o7km4zT95gdZ61D",
+"usd": 149
+},
+"lib-wasm": {
+"plink": "plink_1UghYKFWJxKObuiSCaplUeft",
+"pln": 81100,
+"url": "https://buy.stripe.com/28EfZhgxQeMO9Uda9kdZ61E",
+"usd": 199
+},
+"lib-ALL": {
+"plink": "plink_1UghYLFWJxKObuiSmACffzCn",
+"pln": 407132,
+"url": "https://buy.stripe.com/00w7sLdlE5cefex6X8dZ61F",
+"usd": 999
+}
+}
